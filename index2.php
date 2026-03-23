@@ -1,6 +1,5 @@
 <?php
 include 'config.php';
-
 $usuario_edit = [
     'id' => '',
     'nome' => '',
